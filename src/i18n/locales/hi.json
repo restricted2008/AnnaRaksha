@@ -1,0 +1,124 @@
+{
+  "app": {
+    "name": "अन्नरक्षा",
+    "tagline": "खेत से थाली तक ट्रैकिंग"
+  },
+  "common": {
+    "next": "आगे",
+    "back": "पीछे",
+    "submit": "सबमिट करें",
+    "cancel": "रद्द करें",
+    "save": "सेव करें",
+    "edit": "संपादित करें",
+    "delete": "मिटाएं",
+    "confirm": "पुष्टि करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "required": "आवश्यक फील्ड",
+    "optional": "वैकल्पिक"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "logout": "लॉग आउट",
+    "mobileNumber": "मोबाइल नंबर",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "fullName": "पूरा नाम",
+    "passwordHelper": "न्यूनतम 8 अक्षर",
+    "loginButton": "साइन इन करें",
+    "registerButton": "खाता बनाएं",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "alreadyHaveAccount": "पहले से खाता है? साइन इन करें",
+    "dontHaveAccount": "खाता नहीं है? पंजीकरण करें"
+  },
+  "registration": {
+    "idType": "आईडी प्रकार",
+    "idNumber": "आईडी नंबर",
+    "uploadPhoto": "फोटो अपलोड करें",
+    "takePhoto": "फोटो लें",
+    "chooseFromGallery": "गैलरी से चुनें",
+    "photoRequired": "फोटो आवश्यक है",
+    "validation": {
+      "aadhaar": "आधार 12 अंकों का होना चाहिए",
+      "pan": "पैन 10 अक्षरों का होना चाहिए",
+      "passport": "पासपोर्ट 8 अक्षरों का होना चाहिए",
+      "voterId": "वोटर आईडी 10 अक्षरों की होनी चाहिए"
+    }
+  },
+  "roles": {
+    "title": "अपनी भूमिका चुनें",
+    "farmer": "किसान",
+    "distributor": "वितरक",
+    "consumer": "उपभोक्ता",
+    "farmerDesc": "अपनी उपज पंजीकृत करें और ट्रैक करें",
+    "distributorDesc": "आपूर्ति श्रृंखला प्रबंधन",
+    "consumerDesc": "उत्पाद की प्रामाणिकता सत्यापित करें"
+  },
+  "languages": {
+    "title": "भाषा चुनें",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "tamil": "தமிழ்",
+    "bengali": "বাংলা",
+    "marathi": "मराठी",
+    "gujarati": "ગુજરાતી",
+    "telugu": "తెలుగు",
+    "kannada": "ಕನ್ನಡ",
+    "malayalam": "മലയാളം",
+    "punjabi": "ਪੰਜਾਬੀ"
+  },
+  "farmer": {
+    "home": "होम",
+    "products": "उत्पाद",
+    "newBatch": "नया बैच",
+    "dashboard": "डैशबोर्ड",
+    "welcomeBack": "वापसी पर स्वागत",
+    "recentBatches": "हाल के बैच",
+    "totalBatches": "कुल बैच",
+    "activeBatches": "सक्रिय बैच",
+    "revenue": "आय"
+  },
+  "batch": {
+    "register": "नया बैच पंजीकृत करें",
+    "crop": "फसल का प्रकार",
+    "quantity": "मात्रा (किलो)",
+    "pricePerKg": "प्रति किलो दाम (₹)",
+    "harvestDate": "कटाई की तारीख",
+    "photos": "फोटो अपलोड करें",
+    "total": "कुल मूल्य",
+    "generateQR": "QR कोड जेनरेट करें",
+    "batchId": "बैच आईडी",
+    "status": "स्थिति",
+    "created": "बनाया गया",
+    "inTransit": "ट्रांजिट में",
+    "stored": "संग्रहीत",
+    "sold": "बेचा गया"
+  },
+  "distributor": {
+    "home": "वितरक डैशबोर्ड",
+    "batches": "बैच प्रबंधन",
+    "updateStatus": "स्थिति अपडेट करें",
+    "markInTransit": "ट्रांजिट मार्क करें",
+    "markStored": "संग्रहीत मार्क करें",
+    "markSold": "बेचा गया मार्क करें"
+  },
+  "consumer": {
+    "scan": "QR कोड स्कैन करें",
+    "verify": "उत्पाद सत्यापित करें",
+    "enterBatchId": "बैच आईडी दर्ज करें",
+    "scanInstruction": "उत्पाद पर QR कोड स्कैन करें या बैच आईडी मैन्युअल रूप से दर्ज करें",
+    "verified": "उत्पाद सत्यापित",
+    "notFound": "बैच नहीं मिला",
+    "productDetails": "उत्पाद विवरण"
+  },
+  "admin": {
+    "dashboard": "एडमिन डैशबोर्ड",
+    "totalFarmers": "कुल किसान",
+    "totalDistributors": "कुल वितरक",
+    "totalBatches": "कुल बैच",
+    "analytics": "एनालिटिक्स",
+    "batchTrends": "बैच पंजीकरण ट्रेंड्स"
+  }
+}

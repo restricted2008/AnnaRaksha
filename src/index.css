@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for mobile-first design */
+@layer base {
+  html, body {
+    @apply font-sans text-text-primary bg-background overflow-x-hidden;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .mobile-container {
+    @apply max-w-mobile mx-auto min-h-screen-mobile bg-background;
+  }
+  
+  .mobile-page {
+    @apply mobile-container p-4;
+  }
+  
+  .form-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all duration-200;
+  }
+  
+  .form-input:focus {
+    @apply shadow-md;
+  }
+  
+  .btn-primary {
+    @apply w-full bg-primary hover:bg-primary-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-md active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply w-full bg-secondary hover:bg-secondary-600 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-md active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply w-full bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-md active:scale-95;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md p-4 transition-all duration-200 hover:shadow-lg;
+  }
+  
+  .card-green {
+    @apply bg-green-50 rounded-xl shadow-md p-4 transition-all duration-200 hover:shadow-lg;
+  }
+  
+  .stat-card {
+    @apply bg-gradient-to-br from-primary-50 to-primary-100 rounded-xl p-4 shadow-md border border-primary-200;
+  }
+  
+  .bottom-nav {
+    @apply fixed bottom-0 left-1/2 transform -translate-x-1/2 w-full max-w-mobile bg-white border-t border-gray-200 shadow-lg;
+  }
+  
+  .nav-item {
+    @apply flex-1 flex flex-col items-center py-2 px-1 transition-all duration-200;
+  }
+  
+  .nav-item.active {
+    @apply text-primary;
+  }
+  
+  .nav-item:not(.active) {
+    @apply text-gray-500;
+  }
+}
+
+/* Animation utilities */
+@layer utilities {
+  .fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  .slide-in-up {
+    animation: slideInUp 0.3s ease-out;
+  }
+  
+  .slide-in-right {
+    animation: slideInRight 0.3s ease-out;
+  }
+  
+  .bounce-in {
+    animation: bounceIn 0.5s ease-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Hide scrollbar for webkit browsers */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom select dropdown */
+.custom-select {
+  @apply appearance-none bg-white;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.75rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+}

@@ -1,0 +1,124 @@
+{
+  "app": {
+    "name": "ANNARAKSHA",
+    "tagline": "Farm to Fork Tracking"
+  },
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "required": "Required field",
+    "optional": "Optional"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "mobileNumber": "Mobile Number",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "passwordHelper": "Minimum 8 characters",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "forgotPassword": "Forgot Password?",
+    "alreadyHaveAccount": "Already have an account? Sign in",
+    "dontHaveAccount": "Don't have an account? Register"
+  },
+  "registration": {
+    "idType": "ID Type",
+    "idNumber": "ID Number",
+    "uploadPhoto": "Upload Photo",
+    "takePhoto": "Take Photo",
+    "chooseFromGallery": "Choose from Gallery",
+    "photoRequired": "Photo is required",
+    "validation": {
+      "aadhaar": "Aadhaar must be 12 digits",
+      "pan": "PAN must be 10 characters",
+      "passport": "Passport must be 8 characters",
+      "voterId": "Voter ID must be 10 characters"
+    }
+  },
+  "roles": {
+    "title": "Select Your Role",
+    "farmer": "Farmer",
+    "distributor": "Distributor",
+    "consumer": "Consumer",
+    "farmerDesc": "Register and track your produce",
+    "distributorDesc": "Manage supply chain logistics",
+    "consumerDesc": "Verify product authenticity"
+  },
+  "languages": {
+    "title": "Choose Language",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "tamil": "தமிழ்",
+    "bengali": "বাংলা",
+    "marathi": "मराठी",
+    "gujarati": "ગુજરાતી",
+    "telugu": "తెలుగు",
+    "kannada": "ಕನ್ನಡ",
+    "malayalam": "മലയാളം",
+    "punjabi": "ਪੰਜਾਬੀ"
+  },
+  "farmer": {
+    "home": "Home",
+    "products": "Products",
+    "newBatch": "New Batch",
+    "dashboard": "Dashboard",
+    "welcomeBack": "Welcome back",
+    "recentBatches": "Recent Batches",
+    "totalBatches": "Total Batches",
+    "activeBatches": "Active Batches",
+    "revenue": "Revenue"
+  },
+  "batch": {
+    "register": "Register New Batch",
+    "crop": "Crop Type",
+    "quantity": "Quantity (kg)",
+    "pricePerKg": "Price per kg (₹)",
+    "harvestDate": "Harvest Date",
+    "photos": "Upload Photos",
+    "total": "Total Value",
+    "generateQR": "Generate QR Code",
+    "batchId": "Batch ID",
+    "status": "Status",
+    "created": "Created",
+    "inTransit": "In Transit",
+    "stored": "Stored",
+    "sold": "Sold"
+  },
+  "distributor": {
+    "home": "Distributor Dashboard",
+    "batches": "Manage Batches",
+    "updateStatus": "Update Status",
+    "markInTransit": "Mark In Transit",
+    "markStored": "Mark Stored",
+    "markSold": "Mark Sold"
+  },
+  "consumer": {
+    "scan": "Scan QR Code",
+    "verify": "Verify Product",
+    "enterBatchId": "Enter Batch ID",
+    "scanInstruction": "Scan the QR code on the product or enter the batch ID manually",
+    "verified": "Product Verified",
+    "notFound": "Batch not found",
+    "productDetails": "Product Details"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "totalFarmers": "Total Farmers",
+    "totalDistributors": "Total Distributors",
+    "totalBatches": "Total Batches",
+    "analytics": "Analytics",
+    "batchTrends": "Batch Registration Trends"
+  }
+}
